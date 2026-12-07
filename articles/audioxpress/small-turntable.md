@@ -43,9 +43,10 @@ it, so the microphone has to be moved 120 mm sideways to face it at 0°.
 
 ![Figure 2: The two-way lying on its side, seen from above, with the four distances the correction needs. The lateral offset is positive here, because the reference axis lies on the side the microphone moves toward at positive angles.](../figures/top-view.png){width=62%}
 
-Off axis, the microphone is then farther from the drivers than intended. In the vertical orbit, behind the
-cabinet, at a nominal 1 m, it is up to 34% farther from the tweeter and 38% farther from the woofer, so
-their responses read up to 2.5 and 2.8 dB low, and the sound arrives up to 1 ms late. Each driver is also
+Off axis, the microphone is then farther from the drivers than it should be. In the vertical orbit at a
+nominal 1 m, behind the cabinet, it is up to 34% farther from the tweeter than intended, and up to 38%
+farther from the woofer: at −119°, the woofer is 1.14 m away instead of 0.83 m. Their responses read up
+to 2.5 and 2.8 dB low, and the sound arrives up to 1 ms late. Each driver is also
 heard from another direction than the nominal angle, by as much as 15°. Since the microphone was moved
 sideways, the errors are not the same on the woofer's side and on the other. At 2 m the level and direction
 errors are about halved, while the delay stays the same, because it depends on where the axis is, whatever
